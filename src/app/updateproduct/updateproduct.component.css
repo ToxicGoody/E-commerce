@@ -1,0 +1,126 @@
+
+body {
+  background-color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-wrapper {
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 500px;
+  margin: 40px auto;
+  box-shadow: 0 0 25px rgba(0, 255, 170, 0.15);
+  color: #fff;
+  transition: all 0.3s ease-in-out;
+}
+
+.form-wrapper:hover {
+  box-shadow: 0 0 35px #00e5ff, 0 0 45px #ff00cc;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #000;
+  text-transform: uppercase;
+  font-weight: 800;
+  text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.3);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: bold;
+  color: #000;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background: #fff;
+  color: #000;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #00e5ff;
+  box-shadow: 0 0 5px #00e5ff;
+}
+
+button[type="submit"] {
+  background-color: #ff00cc;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #00e5ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.success {
+  color: #00ff88;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.error {
+  color: #ff4444;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Back button */
+.back-button {
+  margin-top: 20px;
+  background: transparent;
+  border: 2px solid #ff00cc;
+  color: #ff00cc;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.back-button:hover {
+  background: #ff00cc;
+  color: #fff;
+  box-shadow: 0 0 10px #ff00cc;
+}
+
+
+
+button[routerLink] {
+  width: 100%;
+  margin-top: 20px;
+  background: #6c757d;
+  color: white;
+  padding: 10px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[routerLink]:hover {
+  background-color: #5a6268;
+}

@@ -1,0 +1,21 @@
+
+<div class="container-fluid">
+  <div class="product-detail" *ngIf="products && !loading && !error">
+
+  
+  <button class="back-button" [routerLink]="['/products']">← Back to Products</button>
+
+  <img [src]="products.images[0]" alt="{{ products.title }}" />
+
+  <h3>{{ products.title }}</h3>
+  <p>{{ products.description }}</p>
+  <strong>Price: ${{ products.price }}</strong>
+</div>
+
+</div>
+
+
+
+
+<div *ngIf="loading">Loading...</div>
+<div *ngIf="error">{{ error }}</div>

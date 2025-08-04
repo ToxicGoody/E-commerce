@@ -1,9 +1,14 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { NavbarComponent } from './navbar/navbar.component';
+import { ViewproductsComponent } from './viewproducts/viewproducts.component';
+import { ViewproductbyidComponent } from './viewproductbyid/viewproductbyid.component';
+import { RouterModule } from '@angular/router';
+
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [NavbarComponent, ViewproductsComponent, ViewproductbyidComponent, RouterModule],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })

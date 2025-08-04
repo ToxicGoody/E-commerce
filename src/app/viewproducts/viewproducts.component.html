@@ -1,0 +1,31 @@
+<div class="container-fluid">
+
+  <h2>All Products</h2>
+
+<button class="create-button" [routerLink]="['/create-products']">
+  Create New Product
+</button>
+
+<div *ngIf="loading">Loading...</div>
+
+<!-- ❌ Remove this — it's trying to use products.id -->
+<!-- <a [routerLink]="['/products', products.id]"></a> -->
+
+<div *ngIf="!loading && products.length > 0" class="product-grid">
+  <div *ngFor="let product of products" class="product-card">
+    <a [routerLink]="['/products', product.id]">
+      <img [src]="product.images[0]" alt="{{ product.title }}" />
+      <h3>{{ product.title }}</h3>
+      <strong>₦{{ product.price }}</strong>
+    </a>
+
+    <!-- ✅ Corrected here -->
+    <button class="edit-button" [routerLink]="['/update-products', product.id]">
+      Update
+    </button>
+  </div>
+</div>
+
+<div *ngIf="!loading && products.length === 0">No products found.</div>
+
+</div>

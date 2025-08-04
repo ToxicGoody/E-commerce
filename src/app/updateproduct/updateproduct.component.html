@@ -1,0 +1,35 @@
+<div class="container-fluid">
+
+    <div class="form-wrapper">
+        <h2>✏️ Update Product</h2>
+
+        <form [formGroup]="productForm" (ngSubmit)="updateProduct()">
+
+            <label>Title:</label>
+            <input formControlName="title" type="text" placeholder="Enter product title">
+
+            <label>Price:</label>
+            <input formControlName="price" type="number" placeholder="Enter product price">
+
+            <label>Description:</label>
+            <textarea formControlName="description" placeholder="Enter product description"></textarea>
+
+            <label>Category ID:</label>
+            <input formControlName="categoryId" type="number" placeholder="e.g. 2, 3, 4">
+
+            <label>Image URL:</label>
+            <input formControlName="imageUrl" type="text" placeholder="https://example.com/image.jpg">
+
+            <button type="submit" [disabled]="productForm?.invalid">Update Product</button>
+        </form>
+
+        <!-- Success / Error Messages -->
+        <p class="success" *ngIf="successMessage">{{ successMessage }}</p>
+        <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+        <!-- Back Button -->
+        
+       <button class="back-button" type="button" [routerLink]="['/products']"> ← Back to Products</button>
+</div>
+
+</div>

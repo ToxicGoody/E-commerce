@@ -1,0 +1,35 @@
+
+<div class="container-fluid">
+
+    <div class="form-wrapper">
+    <h2>Create New Product</h2>
+
+    <form [formGroup]="productForm" (ngSubmit)="createProduct()">
+        <label>Title:</label>
+        <input formControlName="title" type="text">
+
+         <label>Price:</label>
+        <input formControlName="price" type="number">
+
+         <label>Description:</label>
+         <textarea formControlName="description"></textarea>
+
+         <label for="category">Category:</label>
+         <select id="category" formControlName="categoryId">
+            <option value="">-- Select Category --</option>
+            <option *ngFor="let category of categories" [value]="category.id">{{category.name}}</option>
+         </select>
+         
+        <label>Image URL:</label>
+        <input formControlName="imageUrl" type="text">
+
+        <button type="submit" [disabled]="productForm.invalid">Create Product</button>
+    </form>
+
+    <p class="success" *ngIf="successMessage">{{successMessage}}</p>
+    <p class="error" *ngIf="errorMessage">{{errorMessage}}</p>
+
+    <button class="back-button" [routerLink]="['/products']">Back To Products</button>
+</div>
+
+</div>
